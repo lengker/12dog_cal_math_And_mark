@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+calculate/
+calculateMath/
+*.safetensors
+*.bin
+*.pt
+*.pth
+model*.index
+speech_assets/
+mark/output/
+*.log
+.DS_Store
+=4.37.2,
